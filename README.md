@@ -35,14 +35,14 @@ Full-stack banking app with Admin and Customer roles: accounts, deposits, withdr
 Employee and payroll management with three roles (System Admin, HR, Line Manager), password hashing and role-based authorization.
 **Stack:** C# · ASP.NET Core MVC · EF Core 9 · SQL Server
 
-### ⚡ [PostgreSQL Indexing & Performance Optimization](https://docs.google.com/document/d/151fSv3h2AxlH6fkwz-twnwdSfslfKtZJFxC00SIeECw/edit?tab=t.0)
+### ⚡ [PostgreSQL Indexing & Performance Optimization]
 Query tuning with PostgreSQL 13.2, `pg_stat_statements` and `pgbench`. My query (Q15) dropped from **669 ms → 276 ms** using an index on `grades.student_id` (Merge Join plan).
 
 ### 📊 [Data Engineering & Visualization – NYC Housing & Transportation](https://github.com/mayaramyy/nyc-housing-transport-dev)
 Team project integrating NYC Open Data housing and transportation datasets into an interactive website. **My role:** dataset integration and post-join cleaning, plus research questions and visualizations.
 **Stack:** Python · Pandas · Data Visualization
 
-### 🚲 [Bike-Sharing Demand Prediction ("Rush Hour")](https://colab.research.google.com/drive/1vLgCJ3FrLluqPeNOXSFIIi3HKVAgEYO2?usp=sharing)
+### 🚲 [Bike-Sharing Demand Prediction ("Rush Hour")]
 Five-phase ML pipeline predicting hourly bike-sharing demand: gradient descent, polynomial regression, bias–variance analysis, regularization and logistic regression.
 **Stack:** Python · NumPy · Scikit-learn
 
