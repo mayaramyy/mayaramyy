@@ -1,4 +1,4 @@
-# Hi, I'm Mayar 👋
+# Hi, I'm Maya👋
 
 **Data Science student at the German International University (GIU)** · Data analysis · Machine learning · Full-stack development
 
