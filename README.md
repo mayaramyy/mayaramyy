@@ -4,7 +4,7 @@
 
 I build data pipelines, ML models and web applications, and I have hands-on experience analysing real business data (BEL Group) and working with banking technology (NBE).
 
-📍 Cairo, Egypt · 📫 *add email / LinkedIn here*
+📍 Cairo, Egypt · 📫 *mayaelaraby2@gmail.com / www.linkedin.com/in/maya-ramy-532917356*
 
 ---
 
@@ -22,7 +22,7 @@ I build data pipelines, ML models and web applications, and I have hands-on expe
 
 ## ⭐ Featured Projects
 
-### 🤖 [GIU Nexus – AI-Powered Career Platform](https://github.com/mayaramyy/giu-nexus)
+### 🤖 [GIU Nexus – AI-Powered Career Platform](https://github.com/renad006/renad006-giu-nexus-milestone3)
 Platform connecting university students with recruiters. AI extracts skills from profiles, classifies jobs and recommends opportunities.
 **Stack:** React · Node.js · Express · MongoDB Atlas · Hugging Face
 **My work:** React ProfilePage, profile & job-detail features, Express APIs, MongoDB integration, skill extraction, recommendation & classification.
@@ -38,7 +38,7 @@ Employee and payroll management with three roles (System Admin, HR, Line Manager
 ### ⚡ [PostgreSQL Indexing & Performance Optimization]
 Query tuning with PostgreSQL 13.2, `pg_stat_statements` and `pgbench`. My query (Q15) dropped from **669 ms → 276 ms** using an index on `grades.student_id` (Merge Join plan).
 
-### 📊 [Data Engineering & Visualization – NYC Housing & Transportation](https://github.com/mayaramyy/nyc-housing-transport-dev)
+### 📊 [Data Engineering & Visualization – NYC Housing & Transportation](https://github.com/SalmaAhmed101/nyc-housing-transportation-analysis)
 Team project integrating NYC Open Data housing and transportation datasets into an interactive website. **My role:** dataset integration and post-join cleaning, plus research questions and visualizations.
 **Stack:** Python · Pandas · Data Visualization
 
