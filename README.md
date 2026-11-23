@@ -67,8 +67,6 @@ Payments, Archiving & Inquiries team; ASP.NET MVC/Web Forms, SQL Server, jQuery,
 | Project | Stack |
 |---|---|
 | [GIU Yearbook](https://github.com/mayaramyy/giu-yearbook) | Angular, NgRx, TypeScript |
-| [Todo App](https://github.com/mayaramyy/todo-nextjs) | Next.js, TypeScript |
-
 ---
 
 ## 📈 GitHub Stats
