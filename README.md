@@ -1,78 +1,118 @@
-# Hi, I'm Maya👋
+<h1 align="center">Maya Ramy Mohamed</h1>
+<p align="center"><strong>Data science &amp; full-stack development</strong> · Cairo, Egypt</p>
+<p align="center">
+  <a href="https://tripelle.vercel.app/">Try Tripelle ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/maya-ramy-532917356">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:mayaelaraby2@gmail.com">Email me</a>
+</p>
 
-**Data Science student at the German International University (GIU)** · Data analysis · Machine learning · Full-stack development
+I study Data Science at the German International University, with a minor in Software Engineering. I like problems where a small design choice changes the outcome. In a booking system, that might be the index that keeps two guests from getting the same room. In a city dataset, it might be choosing the right key before joining two tables.
 
-I build data pipelines, ML models and web applications, and I have hands-on experience analysing real business data (BEL Group) and working with banking technology (NBE).
+## Explore my work
 
-📍 Cairo, Egypt · 📫 *mayaelaraby2@gmail.com / www.linkedin.com/in/maya-ramy-532917356*
+| If you’re interested in… | Start here |
+| --- | --- |
+| Building web products | [Tripelle](#tripelle) · [SkillSwap](#skillswap) |
+| Working with messy data | [NYC housing and transportation](#nyc-housing-and-transportation) · [BEL Group internship](#experience) |
+| Machine learning and databases | [GIU Nexus](#giu-nexus) · [PostgreSQL query tuning](#postgresql-query-tuning) |
 
----
+### Tripelle
 
-## 🧰 Tech Stack
+**Hotel booking and reviews** · NestJS, Next.js, TypeScript, MongoDB Atlas
 
-| Area | Tools |
-|---|---|
-| **Data & ML** | Python, Pandas, NumPy, Scikit-learn, Hugging Face (NER, zero-shot, embeddings), Power BI, Excel |
-| **Databases** | PostgreSQL, SQL Server / LocalDB, MongoDB Atlas |
-| **Backend** | C#, ASP.NET Core MVC, Entity Framework Core, Node.js, Express, NestJS |
-| **Frontend** | React, Next.js, Angular (NgRx, RxJS), TypeScript, HTML/CSS/JS |
-| **Other** | Java / JavaFX, Unity (C#), Git & GitHub, Swagger, Google Apps Script |
+On a team of eight, I built the hotel booking and review flow, from room selection and hold countdowns to cancellation refunds and moderator views. My part covered **10+ REST endpoints** and the Next.js screens that use them.
 
----
+<details>
+<summary><strong>Two guests try to reserve the last room. Who gets it?</strong></summary>
 
-## ⭐ Featured Projects
+The first successful hold gets the room for **10 minutes**. A unique index on room and date prevents a second reservation from claiming the same night. If a guest selects several rooms, one MongoDB transaction reserves them together. If any room is unavailable, the whole hold rolls back.
 
-### 🤖 [GIU Nexus – AI-Powered Career Platform](https://github.com/renad006/renad006-giu-nexus-milestone3)
-Platform connecting university students with recruiters. AI extracts skills from profiles, classifies jobs and recommends opportunities.
-**Stack:** React · Node.js · Express · MongoDB Atlas · Hugging Face
-**My work:** React ProfilePage, profile & job-detail features, Express APIs, MongoDB integration, skill extraction, recommendation & classification.
+On the frontend, the guest can see how much time is left to confirm. On the backend, confirmation and cancellation use conditional updates so a repeated request cannot confirm or refund the same reservation twice.
 
-### 🏦 [MiniBank – Banking Management System](https://github.com/mayaramyy/MiniBank)
-Full-stack banking app with Admin and Customer roles: accounts, deposits, withdrawals, transfers, EGP/USD conversion and transaction history.
-**Stack:** C# · ASP.NET Core MVC · EF Core · SQL Server
+</details>
 
-### 👥 [HRMS – Human Resource Management System]
-Employee and payroll management with three roles (System Admin, HR, Line Manager), password hashing and role-based authorization.
-**Stack:** C# · ASP.NET Core MVC · EF Core 9 · SQL Server
+[Try the app ↗](https://tripelle.vercel.app/) · [Source code](https://github.com/Mari121177/travel-platform) · [Backend API](https://travel-platform-api-3kpq.onrender.com/)
 
-### ⚡ [PostgreSQL Indexing & Performance Optimization]
-Query tuning with PostgreSQL 13.2, `pg_stat_statements` and `pgbench`. My query (Q15) dropped from **669 ms → 276 ms** using an index on `grades.student_id` (Merge Join plan).
+### SkillSwap
 
-### 📊 [Data Engineering & Visualization – NYC Housing & Transportation](https://github.com/SalmaAhmed101/nyc-housing-transportation-analysis)
-Team project integrating NYC Open Data housing and transportation datasets into an interactive website. **My role:** dataset integration and post-join cleaning, plus research questions and visualizations.
-**Stack:** Python · Pandas · Data Visualization
+**Accounting for a course marketplace** · Angular, Laravel, MySQL, Chart.js
 
-### 🚲 [Bike-Sharing Demand Prediction ("Rush Hour")]
-Five-phase ML pipeline predicting hourly bike-sharing demand: gradient descent, polynomial regression, bias–variance analysis, regularization and logistic regression.
-**Stack:** Python · NumPy · Scikit-learn
+On a team of four, I built the accountant’s workspace on both sides of the API. It covers payroll, department budgets, instructor payouts and refund approvals. I wrote **14 PHPUnit feature tests** for the API and tested the Angular services with Jasmine and Karma.
 
-### 🌍 [Travel Planning & Booking Platform]([https://github.com/mayaramyy/travel-platform](https://github.com/Mari121177/travel-platform))
-Team project (8 members) with NestJS + Next.js + MongoDB Atlas. **My role:** hotel booking and reviews modules, room-night availability tracking, integration with the hotel search module.
-**Stack:** NestJS · Next.js · TypeScript · MongoDB · Swagger
+<details>
+<summary><strong>An accountant clicks “Approve refund” twice. What gets recorded?</strong></summary>
 
----
+One refund. The Laravel API takes a row lock and performs three changes in a single database transaction. It creates the budget entry, marks the invoice as refunded and updates the instructor payout. A second approval cannot apply those changes again.
 
-## 💼 Experience
+Instructors receive a **70% revenue share**. I calculate it on the server in integer cents so the payout report and the accounting entries use the same amounts.
 
-**Data Analysis Intern – BEL Group** (Summer 2026)
-Consolidated and validated sales data from 7 distributors (2018–2026), built SKU-level reports in Power BI/Excel, and automated a Google Drive → SharePoint reporting migration with Google Apps Script.
+</details>
 
-**Technology & Applications Intern – National Bank of Egypt** (2026, 4 weeks)
-Payments, Archiving & Inquiries team; ASP.NET MVC/Web Forms, SQL Server, jQuery, JSON/XML.
+[Source code](https://github.com/malakelsadek/skill-swap)
 
----
+### NYC housing and transportation
 
-## 🗂️ More Projects
+**From two city datasets to one analysis** · Python, pandas
 
-| Project | Stack |
-|---|---|
-| [GIU Yearbook](https://github.com/mayaramyy/giu-yearbook) | Angular, NgRx, TypeScript |
----
+I integrated NYC housing filings with traffic-crash records, cleaned the joined data and developed two research questions and visualizations for our team’s interactive site.
 
-## 📈 GitHub Stats
+<details>
+<summary><strong>How do you join a housing filing to a traffic crash?</strong></summary>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayaramyy&layout=compact&hide_border=true)
+My unit of analysis was a **community district in a particular month**. I aggregated each source to that level before joining. This avoids counting the same filing several times when a district has several crashes.
 
----
+The resulting table has **59 districts × 54 months = 3,186 rows**. Each row puts housing filings and new units alongside crashes, injuries and fatalities for the same place and month. I also produced a borough-level table so crashes without a district assignment can still contribute to borough totals.
 
-*Currently learning: data engineering pipelines, advanced ML and scalable backend design.*
+</details>
+
+[Source code and analysis](https://github.com/SalmaAhmed101/nyc-housing-transportation-analysis)
+
+### GIU Nexus
+
+**A career platform for students and recruiters** · React, Express, MongoDB Atlas, Hugging Face
+
+I built the student profile page and job-detail features, connected them to Express APIs and MongoDB, and worked on the models behind skill extraction and job recommendations.
+
+<details>
+<summary><strong>How does a student bio become a job recommendation?</strong></summary>
+
+I used named entity recognition to extract skills from profile text. Embeddings support matching profiles to relevant opportunities, while zero-shot classification assigns job categories. The profile and job-detail screens bring those features into the student’s workflow.
+
+</details>
+
+[Source code](https://github.com/renad006/renad006-giu-nexus-milestone3)
+
+### PostgreSQL query tuning
+
+**669 ms → 276 ms** on my benchmark query · PostgreSQL, pg_stat_statements, pgbench
+
+<details>
+<summary><strong>Which change cut query time by about 59%?</strong></summary>
+
+I added an index on <code>grades.student_id</code> and compared execution plans. The indexed run used a merge join. On this query, the measured difference was **393 ms**.
+
+| Baseline | With the index | Reduction |
+| ---: | ---: | ---: |
+| 669 ms | 276 ms | 58.7% |
+
+</details>
+
+## More projects
+
+| Project | What I worked on |
+| --- | --- |
+| [MiniBank](https://github.com/mayaramyy/MiniBank) | Customer and admin banking workflows, transfers, transaction history and EGP/USD conversion in ASP.NET Core MVC and SQL Server. |
+| Rush Hour | Hourly bike-demand prediction in Python. I explored polynomial regression, bias and variance, and regularization. |
+| HRMS | Employee records, payroll and role-based access with ASP.NET Core MVC, Entity Framework Core and SQL Server. |
+| [GIU Yearbook](https://github.com/mayaramyy/giu-yearbook) | An Angular and TypeScript application using NgRx for state management. |
+| Jackaroo | A JavaFX board game with card-based movement, computer players and safe-zone rules. |
+
+## Experience
+
+**Data Analysis Intern · BEL Group**  
+July 2026 · Consolidated and validated 2018–2026 sales data from **seven distributors**. I built SKU-level reports in Power BI and Excel and automated a Google Drive to SharePoint reporting migration with Google Apps Script.
+
+**Technology & Applications Intern · National Bank of Egypt**  
+August–September 2026 · Spent four weeks with the Payments, Archiving & Inquiries team, working with banking records and learning how payment requests move through ASP.NET and SQL Server applications.
+
+[Back to project guide ↑](#explore-my-work)
