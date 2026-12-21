@@ -1,4 +1,9 @@
-<h1 align="center">Maya Ramy Mohamed</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mayaramyy/mayaramyy/main/portfolio-editor.jpg">
+    <img src="https://raw.githubusercontent.com/mayaramyy/mayaramyy/main/portfolio-editor.gif" width="1200" alt="Maya Ramy Mohamed. A light TypeScript editor cycles through SkillSwap, Tripelle, and GIU Nexus.">
+  </picture>
+</h1>
 <p align="center"><strong>Data science &amp; full-stack development</strong> · Cairo, Egypt</p>
 <p align="center">
   <a href="https://tripelle.vercel.app/">Try Tripelle ↗</a> &nbsp;·&nbsp;
